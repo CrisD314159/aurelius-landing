@@ -13,7 +13,7 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Aurelius Desktop App"
+  title: "Aurelius - A LLM Companion"
 };
 
 export default function RootLayout({

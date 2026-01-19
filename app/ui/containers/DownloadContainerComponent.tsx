@@ -9,7 +9,7 @@ export default function DownloadContainerComponent(){
                 raysSpeed={1.8}
                 lightSpread={1}
                 fadeDistance={2}
-                mouseInfluence={0.1}
+                mouseInfluence={0.3}
                 noiseAmount={0.3}
                 className="custom-rays"
             />

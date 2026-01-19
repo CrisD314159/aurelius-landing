@@ -5,13 +5,16 @@ import {useEffect, useState} from "react";
 
 export default function DownloadCard(){
     const [so, setSo] = useState<'MacOs'|'Windows' |'Not supported'>('MacOs')
+    const [downloadUrl, setDownloadUrl] = useState("#");
 
     useEffect(()=>{
         const so = navigator.userAgent
         if (/Mac/i.test(so)) {
             setSo('MacOs');
+            setDownloadUrl("https://github.com/CrisD314159/aurelius/releases/download/v0.5.0/Aurelius-0.5.0.dmg")
         } else if (/Windows/i.test(so)) {
             setSo('Windows');
+            setDownloadUrl("https://github.com/CrisD314159/aurelius/releases/download/v0.5.0/Aurelius-0.5.0.Setup.exe")
         }else {
             setSo('Not supported')
         }
@@ -42,6 +45,7 @@ export default function DownloadCard(){
 
                 <div className={'w-full flex items-center gap-5'}>
                     <motion.a
+                        href={downloadUrl}
                         whileHover={{ scale: 1.05 }}
                         whileTap={{ scale: 0.95 }}
                         className="mt-4 px-6 py-3 rounded-xl font-semibold transition-all
